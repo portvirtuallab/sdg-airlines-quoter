@@ -90,11 +90,22 @@ td.c{font-family:'IBM Plex Mono',monospace;font-weight:600;white-space:nowrap}
 .embed{width:100%;min-height:900px;border:1px solid var(--line);border-radius:var(--r);background:#fff}
 
 /* footer */
-footer{background:var(--night);color:rgba(255,255,255,.7);font-size:14px;padding:44px 0}
-footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px}
-footer a{color:#fff}
-footer b{color:#fff;display:block;margin-bottom:6px}
-.legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:12.5px}
+/* Escola Europea footer */
+footer.ee{background:#004c99;color:#e6eef8;font:14px/1.6 'Open Sans',Arial,sans-serif}
+footer.ee .wrap{padding-block:40px 24px}
+footer.ee a{color:#fff;text-decoration:none}
+footer.ee a:hover{text-decoration:underline}
+footer.ee p{margin:0;font-size:12.5px;line-height:1.5;color:#d6e2f0}
+.ee-top,.ee-badges,.ee-bottom{display:flex;flex-wrap:wrap;gap:24px;border-bottom:1px solid rgba(255,255,255,.18)}
+.ee-top{align-items:center;padding-bottom:28px}
+.ee-logo{width:96px;height:auto}
+.ee-addr{flex:1 1 240px}
+.ee-badges{padding:28px 0}
+.ee-badges>div{flex:1 1 260px;display:flex;align-items:center;gap:14px}
+.ee-badges img{width:90px;flex:0 0 90px;height:auto}
+.ee-badges img.ee-iso{background:#fff;padding:4px;border-radius:6px}
+.ee-sim{padding:18px 0;font-size:12px;color:#b8c9de;border-bottom:1px solid rgba(255,255,255,.18)}
+.ee-bottom{justify-content:space-between;gap:10px;padding-top:18px;font-size:12px;color:#b8c9de;border:0}
 
 /* phones: one scrolling row of links, bar not sticky */
 @media (max-width:760px){
