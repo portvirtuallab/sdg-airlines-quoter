@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SDG Airlines — Network and fleet</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&family=Kaushan+Script&display=swap">
+<link rel="stylesheet" href="site.css?v=202612211400">
 </head>
 <body data-page="network">
 
@@ -14,13 +14,26 @@
   <div class="wrap">
     <div class="kick">Network &amp; fleet</div>
     <h1>One hub, six services</h1>
-    <p>Every connection is built at Barcelona El Prat. The live route map and schedules are in the quotation tools.</p>
-    <div class="btns"><a class="btn" href="../index.html">Open the route map</a></div>
+    <p>Every connection is built at Barcelona El Prat. Spin the globe to follow each rotation; schedules and rates are in the rate desk.</p>
+    <div class="btns"><a class="btn" href="#globe-sec">Spin the globe</a><a class="btn ghost" href="../index.html">Book now</a></div>
   </div>
 </div>
 <nav class="sub" aria-label="On this page"><div class="wrap">
-  <a href="#services">Services</a><a href="#locations">Locations</a><a href="#fleet-sec">Our fleet</a><a href="#types">Aircraft types</a>
+  <a href="#globe-sec">Route globe</a><a href="#services">Services</a><a href="#locations">Locations</a><a href="#fleet-sec">Our fleet</a><a href="#types">Aircraft types</a>
 </div></nav>
+
+<section class="globe-sec" id="globe-sec">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Route globe</div>
+      <h2>Follow every rotation</h2>
+      <p>Each line is a leg of an SDG rotation, read live from the rate desk data. Pick a service to isolate its loop; click a station for its airport and the services that call there.</p>
+      <div class="svc" id="svc"></div>
+      <p class="globe-note">Drag to turn the globe (two fingers on a phone) · Ctrl + scroll or the buttons to zoom · dashed lines are road feeders.</p>
+    </div>
+    <div class="globe" id="globe" role="img" aria-label="3D globe with the SDG Airlines stations and the legs of every rotation"></div>
+  </div>
+</section>
 
 <section id="services">
   <div class="wrap">
@@ -49,7 +62,7 @@
   <div class="wrap">
     <h2>Our fleet</h2>
     <p class="lead">Every aircraft carries the name of a woman who made music history. Seven are in rotation; the rest are in reserve or in the innovation sandbox.</p>
-    <div class="grid" id="fleet"></div>
+    <div class="fleet" id="fleet"></div>
     <div class="card" style="margin-top:28px;background:var(--sky);border:0">
       <h3>Our next aircraft needs a name</h3>
       <p>We are growing. Send us your proposal and tell us in a few lines why that person should join our fleet: international@escolaeuropea.eu</p>
@@ -72,6 +85,6 @@
   </div>
 </section>
 
-<script src="site.js"></script>
+<script src="site.js?v=202612211400"></script>
 </body>
 </html>

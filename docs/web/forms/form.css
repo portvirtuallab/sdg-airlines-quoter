@@ -1,0 +1,43 @@
+/* SDG Airlines printable forms: fill in on screen, print or save as PDF. */
+:root{--navy:#0A1F4E;--blue:#1479D4;--sky:#46B8F2;--line:#b9c6d8;--ink:#121A2B;--ink-2:#55627A}
+*{box-sizing:border-box}
+body{margin:0;background:#e9eef5;color:var(--ink);font:13px/1.45 'IBM Plex Sans',Arial,sans-serif}
+.tools{position:sticky;top:0;z-index:5;display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;padding:12px;background:#0A1F4E;color:#fff}
+.tools a,.tools button{font:600 14px 'IBM Plex Sans',Arial,sans-serif;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:9px 14px;border-radius:10px;text-decoration:none;cursor:pointer}
+.tools button.main{background:linear-gradient(135deg,#1E9BE8,#1479D4);border:0}
+.tools span{font-size:13px;color:#b6cbe6}
+.sheet{width:210mm;min-height:297mm;margin:18px auto;background:#fff;padding:14mm 13mm;box-shadow:0 10px 40px -10px rgba(10,31,78,.35)}
+@media (max-width:840px){.sheet{width:auto;min-height:0;margin:10px;padding:18px}}
+header.fh{display:flex;align-items:center;gap:12px;padding-bottom:10px;border-bottom:3px solid var(--navy);margin-bottom:12px}
+header.fh svg{width:54px;color:var(--navy)}
+header.fh b{display:block;font:800 22px/1 Archivo,Arial,sans-serif;color:var(--navy)}
+header.fh em{font:16px 'Kaushan Script',cursive;color:var(--blue);font-style:normal}
+header.fh .t{margin-left:auto;text-align:right}
+header.fh .t h1{font:800 18px Archivo,Arial,sans-serif;margin:0;color:var(--navy);text-transform:uppercase;letter-spacing:.02em}
+header.fh .t small{color:var(--ink-2)}
+h2{font:700 11px 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--navy);margin:12px 0 0;padding:5px 8px}
+.g{display:grid;grid-template-columns:repeat(12,1fr);border-left:1px solid var(--line);border-top:1px solid var(--line)}
+.g label{grid-column:span var(--s,6);display:flex;flex-direction:column;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px 6px 2px;min-height:44px}
+.g label span{font-size:9.5px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-2)}
+.g input,.g textarea,.g select{border:0;font:13px 'IBM Plex Sans',Arial,sans-serif;color:var(--ink);padding:3px 0;background:transparent;width:100%;resize:vertical}
+.g input:focus,.g textarea:focus,.g select:focus{outline:2px solid var(--sky);outline-offset:1px;border-radius:3px}
+.g textarea{min-height:46px}
+table{width:100%;border-collapse:collapse;margin-top:0}
+th{font-size:9.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-2);text-align:left;padding:5px 6px;border:1px solid var(--line);background:#f3f7fc}
+td{border:1px solid var(--line);padding:0}
+td input{width:100%;border:0;font:13px 'IBM Plex Sans',Arial,sans-serif;padding:7px 6px;background:transparent}
+td.r input,td.r{text-align:right}
+tfoot td{font-weight:700;padding:7px 6px;background:#f3f7fc}
+.chk{display:flex;flex-wrap:wrap;gap:6px 16px;padding:8px 6px;border:1px solid var(--line);border-top:0}
+.chk label{display:flex;gap:6px;align-items:center;font-size:12px}
+.note{font-size:10.5px;color:var(--ink-2);margin-top:12px;border-top:1px solid var(--line);padding-top:8px}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:22px}
+.sign div{border-top:1px solid var(--ink);padding-top:4px;font-size:10.5px;color:var(--ink-2);min-height:40px}
+@media print{
+  @page{size:A4;margin:0}
+  body{background:#fff}
+  .tools{display:none}
+  .sheet{margin:0;box-shadow:none;width:auto;min-height:0}
+  h2,th,tfoot td{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  input::placeholder,textarea::placeholder{color:transparent}
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SDG Airlines — Booking request form</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700..800&family=IBM+Plex+Mono:wght@600&family=IBM+Plex+Sans:wght@400;600&family=Kaushan+Script&display=swap">
+<link rel="stylesheet" href="form.css?v=202612211400">
+</head>
+<body>
+<div class="tools">
+  <a href="../booking.html#downloads">← Cargo desk</a>
+  <button class="main" type="button" onclick="print()">Print / save as PDF</button>
+  <button type="button" onclick="document.querySelector('form').reset()">Clear</button>
+  <span>Fill it in here, then choose “Save as PDF” in the print window.</span>
+</div>
+
+<form class="sheet" onsubmit="return false">
+  <header class="fh">
+    <svg viewBox="0 0 64 40" aria-hidden="true"><path fill="currentColor" d="M1 23C12 12 25 9 32 18 39 6 51 1 63 3 51 7 41 13 34.5 25L30 38 28 25C21 18.5 11 18 1 23Z"/></svg>
+    <div><b>SDG Airlines</b><em>we fly!</em></div>
+    <div class="t"><h1>Booking request</h1><small>Air cargo · prefix 083 · training simulation</small></div>
+  </header>
+
+  <div class="g">
+    <label style="--s:4"><span>Booking reference</span><input placeholder="e.g. SDG-BK-0001"></label>
+    <label style="--s:4"><span>Date of request</span><input type="date"></label>
+    <label style="--s:4"><span>MAWB number</span><input placeholder="083-0000 0000"></label>
+  </div>
+
+  <h2>Parties</h2>
+  <div class="g">
+    <label><span>Shipper — name and address</span><textarea></textarea></label>
+    <label><span>Consignee — name and address</span><textarea></textarea></label>
+    <label><span>Notify party</span><textarea></textarea></label>
+    <label><span>Forwarder / agent, IATA code</span><textarea></textarea></label>
+  </div>
+
+  <h2>Routing</h2>
+  <div class="g">
+    <label style="--s:3"><span>Origin (IATA)</span><input maxlength="3" placeholder="BCN"></label>
+    <label style="--s:3"><span>Destination (IATA)</span><input maxlength="3" placeholder="JED"></label>
+    <label style="--s:3"><span>Service</span><select><option></option><option>ASIA</option><option>AZAHAR</option><option>EASTMED</option><option>RED SEA</option><option>WEST AFRICA</option><option>WESTMED</option></select></label>
+    <label style="--s:3"><span>Requested flight / date</span><input placeholder="Z9210 / 12 Jan"></label>
+    <label style="--s:4"><span>Incoterm</span><select><option></option><option>EXW</option><option>FCA</option><option>CPT</option><option>CIP</option><option>DAP</option><option>DPU</option><option>DDP</option></select></label>
+    <label style="--s:4"><span>Freight payment</span><select><option></option><option>Prepaid (PP)</option><option>Collect (CC)</option></select></label>
+    <label style="--s:4"><span>Quotation reference</span><input placeholder="From the rate desk"></label>
+  </div>
+
+  <h2>Consignment</h2>
+  <table>
+    <thead><tr><th style="width:9%">Pieces</th><th style="width:12%">Gross kg</th><th style="width:9%">L cm</th><th style="width:9%">W cm</th><th style="width:9%">H cm</th><th>Nature and quantity of goods</th><th style="width:12%">Packing</th></tr></thead>
+    <tbody>
+      <tr><td><input inputmode="numeric"></td><td><input inputmode="decimal"></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td></tr>
+      <tr><td><input inputmode="numeric"></td><td><input inputmode="decimal"></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td></tr>
+      <tr><td><input inputmode="numeric"></td><td><input inputmode="decimal"></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td></tr>
+      <tr><td><input inputmode="numeric"></td><td><input inputmode="decimal"></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td></tr>
+    </tbody>
+  </table>
+  <div class="g">
+    <label style="--s:4"><span>Total pieces</span><input></label>
+    <label style="--s:4"><span>Total gross weight (kg)</span><input></label>
+    <label style="--s:4"><span>Chargeable weight (kg)</span><input></label>
+  </div>
+
+  <h2>Special handling</h2>
+  <div class="chk">
+    <label><input type="checkbox"> GEN general</label>
+    <label><input type="checkbox"> PER perishable</label>
+    <label><input type="checkbox"> PIL pharma</label>
+    <label><input type="checkbox"> COL cool 2–8 °C</label>
+    <label><input type="checkbox"> DGR dangerous goods</label>
+    <label><input type="checkbox"> AVI live animals</label>
+    <label><input type="checkbox"> VAL valuables</label>
+    <label><input type="checkbox"> HEA heavy</label>
+  </div>
+  <div class="g">
+    <label style="--s:4"><span>UN number(s), if DGR</span><input></label>
+    <label style="--s:4"><span>Temperature range</span><input placeholder="+2 / +8 °C"></label>
+    <label style="--s:4"><span>ULD preferred</span><input placeholder="AKE, PMC, PAG…"></label>
+    <label style="--s:12"><span>Remarks</span><textarea></textarea></label>
+  </div>
+
+  <div class="sign">
+    <div>Shipper or agent — name, signature and date</div>
+    <div>SDG Airlines booking agent — confirmation</div>
+  </div>
+  <p class="note">Book on the SDG rate desk: portvirtuallab.github.io/sdg-airlines-quoter. SDG Airlines exists only in the Port Virtual Lab, a training simulation of Escola Europea – Intermodal Transport. This form has no value outside the simulation.</p>
+</form>
+</body>
+</html>
