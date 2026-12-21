@@ -19,13 +19,31 @@ document.body.insertAdjacentHTML("afterbegin",
   '<a class="cta" href="../quote.html">Rate quotation</a></nav></div></header>');
 
 document.body.insertAdjacentHTML("beforeend",
-  '<footer><div class="wrap">' +
-  '<div><b>SDG Airlines · Air Cargo Division</b>Hub Barcelona El Prat (BCN). Prefix 083.<br>A training airline of the Port Virtual Lab.</div>' +
-  '<div><b>Tools</b><a href="../quote.html">Rate quotation</a><br><a href="../arrival.html">Arrival charges</a><br><a href="../glossary.html">Glossary and air cargo facts</a></div>' +
-  '<div><b>Escola Europea</b><a href="https://www.escolaeuropea.eu">escolaeuropea.eu</a><br><a href="https://www.linkedin.com/school/escola-europea-intermodal-transport/">LinkedIn</a> · <a href="https://www.instagram.com/escolaeuropeaeu/">Instagram</a><br>info@escolaeuropea.eu</div>' +
-  '<div class="legal">SDG Airlines exists only in the virtual world of the Port Virtual Lab, a training simulation run by Escola Europea – Intermodal Transport. It offers no real services and any resemblance to reality is coincidental. ' +
-  'Port Virtual Lab®, SDG Lines®, SDG Airlines®, MEDtrade® and Playforwarding® are owned by Escola Europea de Short Sea Shipping AEIE. ' +
-  'Photos from <a href="https://www.pexels.com/license/">Pexels</a>, free to use under the Pexels licence.</div>' +
+  /* Escola Europea footer, as supplied by the school. */
+  '<footer class="ee"><div class="wrap">' +
+  '<div class="ee-top">' +
+    '<img class="ee-logo" src="https://escolaeuropea.eu/wp-content/uploads/2023/12/logo-blanco-fondo-transparente.png" alt="Escola Europea – Transporte Intermodal">' +
+    '<div class="ee-addr">Moll de Barcelona s/n · Jardins de l\'Areté, 1<br>08039 Barcelona (España)<br>(+34) 93 298 6070 · <a href="mailto:info@escolaeuropea.eu">info@escolaeuropea.eu</a></div>' +
+    '<div class="ee-social">' +
+      '<a href="https://www.linkedin.com/school/escola-europea-intermodal-transport/">LinkedIn</a> · ' +
+      '<a href="https://www.instagram.com/escolaeuropeaeu/">Instagram</a> · ' +
+      '<a href="https://www.facebook.com/ESCOLAEUROPEA/">Facebook</a> · ' +
+      '<a href="https://www.youtube.com/@EscolaEuropea">YouTube</a> · ' +
+      '<a href="https://www.pvl.one/">pvl.one</a>' +
+    '</div>' +
+  '</div>' +
+  '<div class="ee-badges">' +
+    '<div><img src="https://escolaeuropea.eu/wp-content/uploads/2026/05/Brand_Spain_9001_EN_2821-26-EEIT.jpg" alt="Certificación ISO 9001:2015" class="ee-iso"><p>Certificado según la norma UNE-EN ISO 9001:2015 para actividades de formación en transporte y logística.</p></div>' +
+    '<div><img src="https://escolaeuropea.eu/wp-content/uploads/2025/03/PFS-Leader-Badge-Full-Negative_sm-1.png" alt="Líder del Pacto por las Habilidades"><p>Miembro del #PactForSkills, la iniciativa de la Comisión Europea para las competencias de los trabajadores en Europa.</p></div>' +
+    '<div><a href="https://www.accio.gencat.cat/ca/accio/processos-acreditacio/agents-suport-internacionalitzacio/"><img src="https://escolaeuropea.eu/wp-content/uploads/2025/04/Logo_AgentsofInternationalization_sm.png" alt="ACCIÓ Agent de Suport a la Internacionalització"></a><p>Acreditado por ACCIÓ como Agente de Apoyo a la Internacionalización.</p></div>' +
+  '</div>' +
+  '<div class="ee-sim">SDG Airlines exists only in the virtual world of the Port Virtual Lab, a training simulation run by Escola Europea – Intermodal Transport. It offers no real services. ' +
+    'Port Virtual Lab®, SDG Lines®, SDG Airlines®, MEDtrade® and Playforwarding® are owned by Escola Europea de Short Sea Shipping AEIE. ' +
+    'Photos from <a href="https://www.pexels.com/license/">Pexels</a>.</div>' +
+  '<div class="ee-bottom">' +
+    '<div>&copy; 2026 Escola Europea – Transporte Intermodal. Todos los derechos reservados.</div>' +
+    '<div><a href="https://escolaeuropea.eu/legal-notice/">Aviso legal</a> · <a href="https://escolaeuropea.eu/privacy-policy/">Política de privacidad</a></div>' +
+  '</div>' +
   "</div></footer>");
 
 /* Videos: a poster that becomes the YouTube player on click. */
