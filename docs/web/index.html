@@ -6,82 +6,124 @@
 <title>SDG Airlines — We fly</title>
 <meta name="description" content="SDG Airlines, the air cargo carrier of the Port Virtual Lab training simulation by Escola Europea – Intermodal Transport.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="site.css?v=202612211000">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&family=Kaushan+Script&display=swap">
+<link rel="stylesheet" href="site.css?v=202612211400">
 </head>
 <body data-page="home">
 
-<div class="hero" style="background-image:url(img/hero-landing.jpg)">
+<div class="hero home">
+  <img class="plane" src="img/atr-sdg.webp" alt="ATR 72 freighter in SDG Airlines livery in flight" fetchpriority="high">
   <div class="wrap">
     <div class="kick">Port Virtual Lab · Air cargo division</div>
-    <h1>We fly what keeps<br>the world working</h1>
+    <h1>We fly what keeps the world working<span class="script">we fly!</span></h1>
     <p>Six services from our Barcelona hub to the Mediterranean, West Africa, the Gulf and Asia. Quote a shipment, book it and follow it — inside the simulation.</p>
     <div class="btns">
-      <a class="btn" href="../quote.html">Quote a shipment</a>
-      <a class="btn ghost" href="network.html">See the network</a>
+      <a class="btn" href="../index.html">Book now</a>
+      <a class="btn ghost" href="#network">Explore the network</a>
     </div>
   </div>
 </div>
 
+<div class="stats" aria-label="SDG Airlines in numbers">
+  <div class="wrap">
+    <div><b data-stat="stations">26</b><span>stations served</span></div>
+    <div><b data-stat="services">6</b><span>scheduled services</span></div>
+    <div><b data-stat="aircraft">12</b><span>aircraft and trucks</span></div>
+    <div><b data-stat="lanes">0</b><span>published rate lanes</span></div>
+  </div>
+</div>
+<div class="ticker" id="ticker" aria-hidden="true"></div>
+
+<section class="globe-sec" id="network">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Live network</div>
+      <h2>Six rotations, one globe</h2>
+      <p>Every line is a leg of a real SDG rotation, drawn from the same data the rate desk uses. Pick a service to follow its loop; click a station to see who calls there.</p>
+      <div class="svc" id="svc"></div>
+      <p class="globe-note">Drag to turn the globe (two fingers on a phone) · Ctrl + scroll or the buttons to zoom · dashed lines are road feeders.</p>
+      <div class="btns"><a class="btn" href="network.html">Network &amp; fleet</a></div>
+    </div>
+    <div class="globe" id="globe" role="img" aria-label="3D globe with the SDG Airlines stations and the legs of every rotation"></div>
+  </div>
+</section>
+
 <section>
   <div class="wrap split">
     <div>
-      <h2>Welcome on board</h2>
-      <p class="lead">Air cargo carries what cannot wait: food, mail, car parts, electronics, flowers, vaccines and medical supplies, jewellery and other high-value goods, live animals and aircraft parts.</p>
+      <div class="eyebrow">Welcome on board</div>
+      <h2>Air cargo carries what cannot wait</h2>
+      <p class="lead">Food, mail, car parts, electronics, flowers, vaccines and medical supplies, jewellery, live animals and aircraft parts.</p>
       <p>Shipping with SDG Airlines means fast transit, reliable departure and arrival times, almost any destination reachable through our hub, secure handling with low risk, less packaging and warehousing, and a shipment you can trace at every step.</p>
     </div>
     <img src="img/uld-loading.jpg" alt="Ground crew towing a wrapped AKE container past a wide-body engine" loading="lazy">
   </div>
 </section>
 
-<section class="blue">
+<section class="tint">
   <div class="wrap">
-    <h2>The SDG Airlines advantage</h2>
-    <p>Data, automation and digital workflows give us real-time control and visibility across every operation.</p>
+    <div class="head">
+      <div><div class="eyebrow">Product offer</div><h2>What we carry</h2></div>
+      <p class="lead">Four products, one network. Each has its own rules, packaging and handling codes.</p>
+    </div>
     <div class="grid">
-      <div><div class="big">Load</div><h3>More capacity used</h3><p>Smart tools and algorithms plan each load in real time, so less of every aircraft flies empty.</p></div>
-      <div><div class="big">Rate</div><h3>Simpler revenue management</h3><p>A complete view of each customer, and automatic invoice checks that cut friction and errors.</p></div>
-      <div><div class="big">Book</div><h3>A better customer experience</h3><p>Most interactions move to digital channels, so booking is quicker and easier for everyone.</p></div>
+      <a class="card img" href="cargo.html#general"><img src="img/general-cargo.jpg" alt="Netted pallets towed across the apron" loading="lazy"><div><h3>General cargo</h3><p>Retail and consumer goods, textiles, hardware: loose or unitised.</p></div></a>
+      <a class="card img" href="cargo.html#temp"><img src="img/temp-control.jpg" alt="Vials packed into an insulated cool box" loading="lazy"><div><h3>Temperature controlled</h3><p>Pharmaceuticals and life-science products under IATA TCR.</p></div></a>
+      <a class="card img" href="cargo.html#dg"><img src="img/forklift.jpg" alt="Forklift moving stacked goods in a warehouse" loading="lazy"><div><h3>Dangerous goods</h3><p>All nine hazard classes, accepted under the IATA DGR.</p></div></a>
+      <a class="card img" href="cargo.html#perishables"><img src="img/perishables.jpg" alt="Buckets of fresh roses at a flower market" loading="lazy"><div><h3>Perishables</h3><p>Fresh produce and flowers, packed and labelled under IATA PCR.</p></div></a>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2>What we carry</h2>
-    <p class="lead">Four products, one network. Each has its own rules, packaging and handling codes.</p>
+    <div class="head">
+      <div><div class="eyebrow">Our fleet</div><h2>Every aircraft has a name</h2></div>
+      <p class="lead">Each one carries the name of a woman who made music history.</p>
+    </div>
+    <div class="fleet" id="fleet" data-only="4"></div>
+    <div class="btns"><a class="btn light" href="network.html#fleet-sec">Meet the whole fleet</a></div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <div class="eyebrow">The SDG Airlines advantage</div>
+    <h2>Digital from booking to delivery</h2>
+    <p>Data, automation and digital workflows give us real-time control and visibility across every operation.</p>
     <div class="grid">
-      <a class="card img" href="cargo.html#general" style="text-decoration:none;color:inherit"><img src="img/general-cargo.jpg" alt="Netted pallets towed across the apron" loading="lazy"><div><h3>General cargo</h3><p>Retail and consumer goods, textiles, hardware: loose or unitised.</p></div></a>
-      <a class="card img" href="cargo.html#temp" style="text-decoration:none;color:inherit"><img src="img/temp-control.jpg" alt="Vials packed into an insulated cool box" loading="lazy"><div><h3>Temperature controlled</h3><p>Pharmaceuticals and life-science products under IATA TCR.</p></div></a>
-      <a class="card img" href="cargo.html#dg" style="text-decoration:none;color:inherit"><img src="img/forklift.jpg" alt="Forklift moving stacked goods in a warehouse" loading="lazy"><div><h3>Dangerous goods</h3><p>All nine hazard classes, accepted under the IATA DGR.</p></div></a>
-      <a class="card img" href="cargo.html#perishables" style="text-decoration:none;color:inherit"><img src="img/perishables.jpg" alt="Buckets of fresh roses at a flower market" loading="lazy"><div><h3>Perishables</h3><p>Fresh produce and flowers, packed and labelled under IATA PCR.</p></div></a>
+      <div class="card"><div class="big">Load</div><h3>More capacity used</h3><p>Smart tools plan each load in real time, so less of every aircraft flies empty.</p></div>
+      <div class="card"><div class="big">Rate</div><h3>Simpler revenue management</h3><p>A complete view of each customer, and automatic invoice checks that cut friction and errors.</p></div>
+      <div class="card"><div class="big">Book</div><h3>A better customer experience</h3><p>Quote and book in the rate desk, download your documents, and learn the vocabulary in the cargo desk.</p></div>
     </div>
   </div>
 </section>
 
 <section class="tint">
+  <div class="wrap brand">
+    <div class="logo-big" data-logo role="img" aria-label="SDG Airlines logo"></div>
+    <div>
+      <div class="eyebrow">Our livery</div>
+      <h2>Blue, white and the gull</h2>
+      <p class="lead">The gull on the tail, the deep fuselage blue and the words <span class="script" style="color:var(--blue-2);font-size:1.2em">we fly!</span> travel on every SDG aircraft, truck and document.</p>
+      <p>The tail also carries the colour wheel of the United Nations Sustainable Development Goals, the SDG in our name.</p>
+      <div class="btns"><a class="btn" href="company.html">About SDG Airlines</a></div>
+    </div>
+  </div>
+</section>
+
+<section>
   <div class="wrap split">
     <div>
-      <h2>Port Virtual Lab</h2>
+      <div class="eyebrow">Port Virtual Lab</div>
+      <h2>Learn by doing</h2>
       <p>SDG Airlines is one of the companies of the Port Virtual Lab, where students of Escola Europea – Intermodal Transport practise maritime and air transport and international trade with real documents, real rules and simulated carriers.</p>
-      <div class="btns"><a class="btn" href="company.html">About SDG Airlines</a></div>
+      <div class="btns"><a class="btn" href="booking.html">Open the cargo desk</a><a class="btn light" href="resources.html#videos">All videos</a></div>
     </div>
     <a class="vid" href="https://www.youtube.com/watch?v=YDHde2zGKGo"><img src="img/takeoff.jpg" alt="" loading="lazy"><span>Port Virtual Lab — watch on YouTube</span></a>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <h2>Tools for your shipment</h2>
-    <div class="grid">
-      <a class="card" href="../quote.html"><h3>Rate quotation</h3><p>Chargeable weight, rate band, surcharges and destination charges, ready as an air waybill rate line.</p></a>
-      <a class="card" href="../arrival.html"><h3>Arrival charges</h3><p>Security, customs, handling and storage at the destination station.</p></a>
-      <a class="card" href="booking.html"><h3>Request a booking</h3><p>Send your shipment details to our sales desk.</p></a>
-      <a class="card" href="../glossary.html"><h3>Glossary</h3><p>Every air cargo term the simulation uses, with sources.</p></a>
-    </div>
-  </div>
-</section>
-
-<script src="site.js?v=202612211000"></script>
+<script src="site.js?v=202612211400"></script>
 </body>
 </html>

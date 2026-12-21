@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SDG Airlines — Quotation sheet</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700..800&family=IBM+Plex+Mono:wght@600&family=IBM+Plex+Sans:wght@400;600&family=Kaushan+Script&display=swap">
+<link rel="stylesheet" href="form.css?v=202612211400">
+</head>
+<body>
+<div class="tools">
+  <a href="../booking.html#downloads">← Cargo desk</a>
+  <button class="main" type="button" onclick="print()">Print / save as PDF</button>
+  <button type="button" onclick="document.querySelector('form').reset();sum()">Clear</button>
+  <a href="../../quote.html">Check it on the rate desk</a>
+</div>
+
+<form class="sheet" onsubmit="return false" oninput="sum()">
+  <header class="fh">
+    <svg viewBox="0 0 64 40" aria-hidden="true"><path fill="currentColor" d="M1 23C12 12 25 9 32 18 39 6 51 1 63 3 51 7 41 13 34.5 25L30 38 28 25C21 18.5 11 18 1 23Z"/></svg>
+    <div><b>SDG Airlines</b><em>we fly!</em></div>
+    <div class="t"><h1>Quotation</h1><small>Air cargo · prefix 083 · training simulation</small></div>
+  </header>
+
+  <div class="g">
+    <label style="--s:4"><span>Quotation number</span><input placeholder="SDG-Q-0001"></label>
+    <label style="--s:4"><span>Date of issue</span><input type="date"></label>
+    <label style="--s:4"><span>Valid until</span><input type="date"></label>
+    <label><span>Customer</span><textarea></textarea></label>
+    <label><span>Prepared by</span><textarea></textarea></label>
+  </div>
+
+  <h2>Shipment</h2>
+  <div class="g">
+    <label style="--s:2"><span>Origin</span><input maxlength="3"></label>
+    <label style="--s:2"><span>Destination</span><input maxlength="3"></label>
+    <label style="--s:4"><span>Commodity</span><input></label>
+    <label style="--s:2"><span>Pieces</span><input inputmode="numeric"></label>
+    <label style="--s:2"><span>Incoterm</span><input></label>
+    <label style="--s:3"><span>Gross weight kg</span><input id="gw" inputmode="decimal"></label>
+    <label style="--s:3"><span>Volume m³</span><input id="vol" inputmode="decimal"></label>
+    <label style="--s:3"><span>Volumetric kg (m³ × 167)</span><input id="vw" readonly></label>
+    <label style="--s:3"><span>Chargeable kg</span><input id="cw" readonly></label>
+  </div>
+
+  <h2>Charges</h2>
+  <table>
+    <thead><tr><th style="width:9%">Code</th><th>Description</th><th style="width:14%">Basis</th><th style="width:14%">Rate</th><th style="width:16%">Amount</th></tr></thead>
+    <tbody id="lines">
+      <tr><td><input value="FRT"></td><td><input value="Air freight"></td><td><input value="per kg"></td><td class="r"><input inputmode="decimal"></td><td class="r"><input class="amt" inputmode="decimal"></td></tr>
+      <tr><td><input value="FSC"></td><td><input value="Fuel surcharge"></td><td><input value="per kg"></td><td class="r"><input inputmode="decimal"></td><td class="r"><input class="amt" inputmode="decimal"></td></tr>
+      <tr><td><input value="SSC"></td><td><input value="Security surcharge"></td><td><input value="per kg"></td><td class="r"><input inputmode="decimal"></td><td class="r"><input class="amt" inputmode="decimal"></td></tr>
+      <tr><td><input value="AWB"></td><td><input value="Air waybill fee"></td><td><input value="per AWB"></td><td class="r"><input inputmode="decimal"></td><td class="r"><input class="amt" inputmode="decimal"></td></tr>
+      <tr><td><input value="HDL"></td><td><input value="Origin handling"></td><td><input></td><td class="r"><input inputmode="decimal"></td><td class="r"><input class="amt" inputmode="decimal"></td></tr>
+      <tr><td><input></td><td><input></td><td><input></td><td class="r"><input inputmode="decimal"></td><td class="r"><input class="amt" inputmode="decimal"></td></tr>
+      <tr><td><input></td><td><input></td><td><input></td><td class="r"><input inputmode="decimal"></td><td class="r"><input class="amt" inputmode="decimal"></td></tr>
+    </tbody>
+    <tfoot><tr><td colspan="4" style="text-align:right">Total (EUR)</td><td class="r" id="tot">0.00</td></tr></tfoot>
+  </table>
+
+  <div class="g">
+    <label style="--s:12"><span>Conditions</span><textarea>Rates subject to space and capacity at the time of booking. Excluded: inland trucking, door delivery, import duties, VAT and customs taxes.</textarea></label>
+  </div>
+
+  <div class="sign">
+    <div>Accepted by the customer — name, signature and date</div>
+    <div>SDG Airlines sales — signature</div>
+  </div>
+  <p class="note">Rate class letters: M minimum, N normal (under 45 kg), Q quantity. Chargeable weight is the greater of gross and volumetric, rounded up to the next half kilo. SDG Airlines exists only in the Port Virtual Lab, a training simulation of Escola Europea – Intermodal Transport.</p>
+</form>
+
+<script>
+function sum() {
+  const n = id => parseFloat((document.getElementById(id).value || "").replace(",", ".")) || 0;
+  const vw = n("vol") * 167, cw = Math.ceil(Math.max(n("gw"), vw) * 2) / 2;
+  document.getElementById("vw").value = vw ? vw.toFixed(1) : "";
+  document.getElementById("cw").value = cw ? cw.toFixed(1) : "";
+  let t = 0;
+  document.querySelectorAll("#lines .amt").forEach(i => { t += parseFloat((i.value || "").replace(",", ".")) || 0; });
+  document.getElementById("tot").textContent = t.toFixed(2);
+}
+</script>
+</body>
+</html>
