@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SDG Airlines — Network and fleet</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-page="network">
+
+<div class="hero short" style="background-image:url(img/hero-landing.jpg)">
+  <div class="wrap">
+    <div class="kick">Network &amp; fleet</div>
+    <h1>One hub, six services</h1>
+    <p>Every connection is built at Barcelona El Prat. The live route map and schedules are in the quotation tools.</p>
+    <div class="btns"><a class="btn" href="../index.html">Open the route map</a></div>
+  </div>
+</div>
+<nav class="sub" aria-label="On this page"><div class="wrap">
+  <a href="#services">Services</a><a href="#locations">Locations</a><a href="#fleet-sec">Our fleet</a><a href="#types">Aircraft types</a>
+</div></nav>
+
+<section id="services">
+  <div class="wrap">
+    <h2>The six services</h2>
+    <p class="lead">Each service is a fixed rotation flown by the same aircraft. EASTMED and WESTMED are one-way loops, so some short hops travel the long way round.</p>
+    <div class="grid">
+      <div class="card"><span class="pill">Hub BCN</span><h3 style="margin-top:12px">AZAHAR</h3><p>Valencia – Barcelona – Brussels – Amsterdam and back. Assigned to a hydrogen truck.</p></div>
+      <div class="card"><span class="pill">Hub FCO</span><h3 style="margin-top:12px">EASTMED</h3><p>Barcelona – Rome – Malta – Athens – Tirana – Istanbul – Amman – Cairo, one-way loop.</p></div>
+      <div class="card"><span class="pill">Hub ALG</span><h3 style="margin-top:12px">WESTMED</h3><p>Barcelona – Algiers – Tunis – Marseille – Lisbon, one-way loop.</p></div>
+      <div class="card"><span class="pill">Hub MAD</span><h3 style="margin-top:12px">WEST AFRICA</h3><p>Barcelona – Madrid – Casablanca – Nouakchott and back.</p></div>
+      <div class="card"><span class="pill">Hub BEY</span><h3 style="margin-top:12px">RED SEA</h3><p>Amman – Beirut and Amman – Tel Aviv, by hydrogen truck.</p></div>
+      <div class="card"><span class="pill">Hub JED</span><h3 style="margin-top:12px">ASIA</h3><p>Barcelona – Jeddah – Dubai – Mumbai – Bangkok – Hong Kong – Busan and back, on the A350F.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="locations" class="tint">
+  <div class="wrap">
+    <h2>Locations</h2>
+    <p class="lead"><b id="n-stations">26</b> stations served, read live from the quotation engine's network data.</p>
+    <div class="tbl"><table id="stations"></table></div>
+  </div>
+</section>
+
+<section id="fleet-sec">
+  <div class="wrap">
+    <h2>Our fleet</h2>
+    <p class="lead">Every aircraft carries the name of a woman who made music history. Seven are in rotation; the rest are in reserve or in the innovation sandbox.</p>
+    <div class="grid" id="fleet"></div>
+    <div class="card" style="margin-top:28px;background:var(--sky);border:0">
+      <h3>Our next aircraft needs a name</h3>
+      <p>We are growing. Send us your proposal and tell us in a few lines why that person should join our fleet: international@escolaeuropea.eu</p>
+    </div>
+  </div>
+</section>
+
+<section id="types" class="tint">
+  <div class="wrap">
+    <h2>Aircraft types</h2>
+    <p class="lead">All our aircraft have a semi-automatic electric Cargo Loading System (CLS) that moves ULDs on board with less manpower and in less time.</p>
+    <div class="grid">
+      <div class="card"><h3>ATR 72-600F</h3><p>Regional turboprop freighter, a stretched ATR 42. Ideal feeder for 5–9 t loads. Takes LD-3, LD-3 reefer and 88×108 and 88×62 pallets.</p></div>
+      <div class="card"><h3>Airbus A321P2F</h3><p>Converted narrow-body with up to 27 t payload: 14 main-deck container positions plus the lower deck. Takes LD-3, 88×125 and 88×62 pallets and AAY containers.</p></div>
+      <div class="card"><h3>Airbus A350F</h3><p>Large wide-body freighter. Over 70% of its structure is composites, titanium and modern alloys, so it is lighter and burns less. Takes PMC pallets and AMA, AMF and AMD containers.</p></div>
+      <div class="card"><h3>Hyzon Class 8</h3><p>Zero-emission hydrogen truck for our road feeder services, AZAHAR and RED SEA.</p></div>
+      <div class="card"><h3>Natilus 60T</h3><p>Autonomous blended-wing freighter with about 60% more volume, using standard containers and existing airports. Sandbox only.</p></div>
+    </div>
+    <div class="btns"><a class="btn" href="resources.html#ulds">See the ULDs</a></div>
+  </div>
+</section>
+
+<script src="site.js"></script>
+</body>
+</html>
